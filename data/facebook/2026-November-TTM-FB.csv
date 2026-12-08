@@ -1,21 +1,68 @@
 ﻿"Campaign name","Ad name","Ad set name",Day,Reach,Impressions,"Amount spent (THB)","Messaging conversations started",Leads,"Reporting starts","Reporting ends"
-"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-24,32733,44937,359.91,,,2026-11-24,2026-11-24
-"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-24,22141,28956,232.22,,,2026-11-24,2026-11-24
-"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-24,2841,3218,191.33,,6,2026-11-24,2026-11-24
-"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-24,4529,5125,432.58,1,8,2026-11-24,2026-11-24
-"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-24,4888,5702,297.93,,9,2026-11-24,2026-11-24
-"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-24,5627,6523,508.23,1,13,2026-11-24,2026-11-24
-"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-24,6183,6964,335.56,1,4,2026-11-24,2026-11-24
-"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-24,336,355,39.31,,,2026-11-24,2026-11-24
-"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-23,35158,48337,326.43,,,2026-11-23,2026-11-23
-"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-23,29756,40664,257.78,,,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-23,2315,2597,191.64,,,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-23,6384,7059,454.02,1,1,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-23,1999,2150,157.84,,4,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-23,4370,5056,394.7,,9,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-23,3083,3437,219.2,,2,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-23,995,1069,104.08,,,2026-11-23,2026-11-23
-"2400 | TTM | Lead Gen | Eastern",test,"TTM | Lead Gen | Eastern-lookalike",2026-11-23,654,662,54.99,1,1,2026-11-23,2026-11-23
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-30,47771,68342,649.76,2,,2026-11-30,2026-11-30
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-30,44562,63770,617.77,,,2026-11-30,2026-11-30
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-30,0,0,0,2,,2026-11-30,2026-11-30
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-30,6504,8255,773.31,,24,2026-11-30,2026-11-30
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-30,843,888,34.83,,,2026-11-30,2026-11-30
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-30,7035,8628,831.47,1,17,2026-11-30,2026-11-30
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-30,464,494,95.87,,1,2026-11-30,2026-11-30
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-29,45771,65362,649.46,,,2026-11-29,2026-11-29
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-29,40729,61319,613.53,,,2026-11-29,2026-11-29
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-29,10475,13394,496.69,,16,2026-11-29,2026-11-29
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-29,8257,10421,1060.02,,28,2026-11-29,2026-11-29
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-29,6679,8350,284.18,1,10,2026-11-29,2026-11-29
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-29,8996,10927,1001.86,,12,2026-11-29,2026-11-29
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-29,6862,8650,596.16,,9,2026-11-29,2026-11-29
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-29,2008,2344,383.7,,3,2026-11-29,2026-11-29
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-28,44912,65412,648.61,1,,2026-11-28,2026-11-28
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-28,44298,61350,617.74,1,,2026-11-28,2026-11-28
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-28,6599,8706,406.74,,7,2026-11-28,2026-11-28
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-28,5207,6757,742.88,1,14,2026-11-28,2026-11-28
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-28,5055,6131,256.92,1,2,2026-11-28,2026-11-28
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-28,11276,13968,810.21,,14,2026-11-28,2026-11-28
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-28,6207,7279,482.72,,10,2026-11-28,2026-11-28
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-28,1006,1189,223.46,,3,2026-11-28,2026-11-28
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-27,47182,69486,646.11,,,2026-11-27,2026-11-27
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-27,45953,64952,612.16,1,,2026-11-27,2026-11-27
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-27,8456,11615,556.83,1,14,2026-11-27,2026-11-27
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-27,6884,9384,1048.81,2,24,2026-11-27,2026-11-27
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-27,9077,11751,506.44,1,9,2026-11-27,2026-11-27
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-27,19863,26226,1054.92,,20,2026-11-27,2026-11-27
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-27,14315,17780,581.47,,8,2026-11-27,2026-11-27
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-27,838,962,132.61,,4,2026-11-27,2026-11-27
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-26,49771,71924,643.75,1,,2026-11-26,2026-11-26
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-26,48551,67484,610.37,2,,2026-11-26,2026-11-26
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-26,11966,15489,673.51,2,13,2026-11-26,2026-11-26
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-26,8814,12122,1295.59,2,19,2026-11-26,2026-11-26
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-26,12121,15554,706.1,1,11,2026-11-26,2026-11-26
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-26,27132,37854,1268.69,,23,2026-11-26,2026-11-26
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-26,16687,22320,662.52,,8,2026-11-26,2026-11-26
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-26,365,400,45.81,,,2026-11-26,2026-11-26
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-25,55132,76735,647.15,,,2026-11-25,2026-11-25
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-25,55195,74505,615.89,,,2026-11-25,2026-11-25
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-25,6166,7949,434.5,,6,2026-11-25,2026-11-25
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-25,6393,8465,877.29,1,14,2026-11-25,2026-11-25
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-25,8542,11107,452.41,,3,2026-11-25,2026-11-25
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-25,19111,24646,976.92,1,12,2026-11-25,2026-11-25
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-25,14687,18340,686.33,,12,2026-11-25,2026-11-25
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-25,292,311,30.34,,,2026-11-25,2026-11-25
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-24,48809,78430,649.18,,,2026-11-24,2026-11-24
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-24,53673,76901,616.54,,,2026-11-24,2026-11-24
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-24,6582,7720,419.48,2,10,2026-11-24,2026-11-24
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-24,10187,11726,949.42,1,13,2026-11-24,2026-11-24
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-24,9481,11605,549.28,,12,2026-11-24,2026-11-24
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-24,11587,13115,861.83,1,17,2026-11-24,2026-11-24
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-24,10280,11924,600.43,1,7,2026-11-24,2026-11-24
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-24,605,643,63.26,,,2026-11-24,2026-11-24
+"2400 | TTM | Awareness | BKK","awareness - BKK","TTM | Awareness | BKK",2026-11-23,35174,48432,327.25,,,2026-11-23,2026-11-23
+"2400 | TTM | Awareness | Eastern","awareness - Eastern","TTM | Awareness | Eastern",2026-11-23,29756,40707,258.15,,,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | Eastern","Eastern- Merchant - Nov","TTM | Lead Gen | Eastern-Business Owner/SME",2026-11-23,2323,2607,192.9,,,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | Eastern","Eastern-constructor - Nov","TTM | Lead Gen | Eastern-Eastern-Constructors",2026-11-23,6386,7067,454.49,1,1,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-23,2008,2158,158.42,,4,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-Constructors",2026-11-23,4381,5071,396.48,,9,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | BKK","BKK- Merchant - Nov","TTM | Lead Gen | BKK-Business Owner/SME",2026-11-23,3086,3439,219.24,,2,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | BKK","BKK-constructor - Nov","TTM | Lead Gen | BKK-lookalike",2026-11-23,996,1070,106.56,,,2026-11-23,2026-11-23
+"2400 | TTM | Lead Gen | Eastern",test,"TTM | Lead Gen | Eastern-lookalike",2026-11-23,656,663,55.07,1,1,2026-11-23,2026-11-23
 "2400 | TTM | Message | Bangkok Metropolitan","BKK-constructor 01","TTM-Message-Bangkok Metropolis-Constructors",2026-11-19,0,0,0,1,1,2026-11-19,2026-11-19
 "2400 | TTM | Message | Bangkok Metropolitan","BKK-constructor 01","TTM-Message-Bangkok Metropolis-Constructors",2026-11-18,0,0,0,1,1,2026-11-18,2026-11-18
 "2400 | TTM | Message | Bangkok Metropolitan","BKK-Grocery shop","TTM-Message-Bangkok Metropolis-Business Owner/SME",2026-11-17,0,0,0,1,1,2026-11-17,2026-11-17
